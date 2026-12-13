@@ -15,3 +15,14 @@
 /* Official Jiayu identity */
 .brand .brand-mark{width:38px;height:38px;flex:none;object-fit:cover;border-radius:10px;box-shadow:0 0 0 1px #ad315c2b}.brand em{color:#974060}.hero-stamp{background:#f5d9e4;color:#842547;border:1px solid #e4a8bd}.top nav .saved-link{background:#f8e4ec;border-color:#e5b7ca;color:#842547}.kicker i{background:#cf4378}
 @media(max-width:670px){.brand{font-size:15px}.brand .brand-mark{width:30px;height:30px;border-radius:8px}}
+
+/* Produce photographs and clearly labelled illustrative images */
+.recipe-head.has-produce-media{grid-template-columns:minmax(0,1fr) minmax(230px,.87fr);gap:clamp(14px,3vw,32px)}
+.produce-media{margin:0;min-width:0}
+.produce-media img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r);background:#f3eee2}
+.produce-media figcaption{font-size:.75rem;color:var(--muted);line-height:1.45;padding:6px 2px 0}
+.produce-media figcaption a{color:inherit;text-underline-offset:2px}
+@media(max-width:650px){
+ .recipe-head.has-produce-media{grid-template-columns:minmax(0,1fr)}
+ .produce-media img{aspect-ratio:16/10}
+}
